@@ -21,4 +21,5 @@
 ## How to Run
 
 javac bank.java
+
 java bankdemo
